@@ -1,0 +1,35 @@
+---
+layout: page
+title: "Articles"
+eyebrow: "Insights"
+heading: "The 100-part practitioner series"
+lede: "Real cases, frameworks and checklists on compliance, controls and business risk — written for business owners and practitioners. A new article is published every day at 4:30 PM IST."
+permalink: /articles/
+---
+{% assign published = site.posts | size %}{% assign cats = site.posts | map: 'category_name' | uniq | sort %}
+<section class="section pt0">
+  <div class="wrap">
+    <div class="toolbar">
+      <p class="count"><strong>{{ published }}</strong> of {{ site.series_total }} articles published</p>
+      <input id="q" type="search" placeholder="Search articles…" aria-label="Search articles">
+    </div>
+    <div class="chips" role="group" aria-label="Filter by topic">
+      <button class="chip active" data-f="">All</button>
+      {% for c in cats %}<button class="chip" data-f="{{ c }}">{{ c }}</button>{% endfor %}
+    </div>
+    {% if published > 0 %}
+    <div class="post-grid" id="grid">
+      {% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}
+    </div>
+    <p id="none" class="center muted" hidden>No articles match that search yet.</p>
+    {% else %}
+    <div class="coming"><h3>The first article goes live today at 4:30 PM IST.</h3><p>Check back then — or get every article by email.</p><a class="btn btn-gold" href="{{ site.links.substack }}" rel="noopener">Subscribe on Substack</a></div>
+    {% endif %}
+  </div>
+</section>
+<script>
+(function(){var f='',q=document.getElementById('q'),cards=[].slice.call(document.querySelectorAll('#grid .post-card')),none=document.getElementById('none');
+function run(){var t=(q.value||'').toLowerCase(),n=0;cards.forEach(function(c){var ok=(!f||c.dataset.cat===f)&&(!t||c.textContent.toLowerCase().indexOf(t)>-1);c.hidden=!ok;if(ok)n++;});if(none)none.hidden=n>0;}
+[].forEach.call(document.querySelectorAll('.chip'),function(b){b.addEventListener('click',function(){f=b.dataset.f;[].forEach.call(document.querySelectorAll('.chip'),function(x){x.classList.toggle('active',x===b)});run();});});
+if(q)q.addEventListener('input',run);})();
+</script>

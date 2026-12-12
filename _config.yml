@@ -1,0 +1,29 @@
+title: "Aashok F&C Advisory"
+tagline: "Finance, Compliance & Advisory"
+description: "Finance, accounting, GST, TDS and compliance advisory for SMEs, MSMEs, founders, chartered accountants and overseas clients. Home of the 100-part practitioner series by Aashok Kumar Sharma."
+url: "https://aashok-fc-advisory.github.io"
+baseurl: ""
+author:
+  name: "Aashok Kumar Sharma"
+email: "aashokfcadvisory@gmail.com"
+lang: en_IN
+timezone: Asia/Kolkata
+future: false
+permalink: /articles/:title/
+logo: /assets/img/logo.png
+image: /assets/img/hero.jpg
+series_total: 100
+links:
+  website: "https://aashokfcadvisory.wordpress.com"
+  substack: "https://aashokfcadvisory.substack.com"
+  linkedin: "https://www.linkedin.com/company/aashok-fc-advisory/"
+  blogger: "https://aashokfcadvisory.blogspot.com"
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+feed:
+  path: feed.xml
+exclude:
+  - README.md
+  - .github

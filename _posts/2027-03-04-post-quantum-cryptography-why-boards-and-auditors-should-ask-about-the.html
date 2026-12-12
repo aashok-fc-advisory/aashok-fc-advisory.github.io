@@ -1,0 +1,113 @@
+---
+layout: "post"
+title: "Post-Quantum Cryptography: Why Boards and Auditors Should Ask About the Encryption Deadline Now"
+description: "A quantum computer capable of breaking today's encryption may still be years off. Data stolen today to be decrypted later is leaving networks right now."
+date: "2027-03-04 16:30:00 +0530"
+number: 83
+category_name: "AI & Technology"
+tags: ["ArtificialIntelligence", "Technology", "Innovation", "Finance", "Accounting"]
+cover: "/assets/covers/article-083.jpg"
+image: "/assets/covers/article-083.jpg"
+permalink: "/articles/post-quantum-cryptography-why-boards-and-auditors-should-ask-about-the/"
+---
+<p>Most IT general controls reviews check that data is encrypted in transit and at rest. Few ask a follow-up question: <strong>encrypted with what, and for how long will that protection last?</strong></p>
+<p>For records that must stay confidential for a decade or more — client tax files, medical data, contracts, designs — the honest answer may already be &quot;not long enough.&quot; That question now belongs in audit committee and board conversations.</p>
+<h2>A 1994 algorithm and a 2024 deadline</h2>
+<p>In 1994 <strong>Peter Shor</strong>, a mathematician at Bell Labs, published an algorithm showing that a sufficiently powerful <strong>quantum computer</strong> could factor large numbers, and solve related problems, dramatically faster than any conventional machine.</p>
+<p>That matters because much of the world's digital security — protecting online banking, payments, email, software updates and government communications — relies on those problems being <strong>practically impossible</strong> to solve.</p>
+<p>For thirty years no quantum computer could run Shor's algorithm at scale, and none can yet.</p>
+<p>But on <strong>13 August 2024</strong> the US National Institute of Standards and Technology published its first three <strong>post-quantum cryptography standards</strong> — FIPS 203, 204 and 205 — and later that year proposed <strong>deprecating</strong> widely used algorithms such as RSA and elliptic-curve cryptography by 2030 and disallowing them by 2035.</p>
+<p><strong>Governments aren't waiting for the quantum computer, and businesses shouldn't either.</strong></p>
+<h2>Why a future machine is today's risk</h2>
+<p><strong>Harvest now, decrypt later.</strong> Attackers can steal encrypted data now and store it until quantum machines can break it. Any data needing confidentiality for ten years or more — health records, legal papers, trade secrets, financial data, defence designs — is already exposed.</p>
+<p><strong>Migration is slow.</strong> Encryption is embedded in countless systems, devices, applications and vendor products, and past cryptographic changes have taken large organisations many years.</p>
+<h2>Lesson from history: Enigma</h2>
+<p>In the Second World War the German military used the <strong>Enigma</strong> machine to encrypt messages and believed it practically unbreakable.</p>
+<p>At Bletchley Park — building on earlier work by Polish mathematicians — codebreakers including <strong>Alan Turing</strong> devised methods and machines that read large volumes of Enigma traffic, which historians widely believe shortened the war.</p>
+<p>The Germans never knew. <strong>Encryption is most dangerous when its users feel safe and an adversary has quietly found a way through.</strong></p>
+<h2>What the NIST standards cover</h2>
+<ul><li><strong>FIPS 203 (ML-KEM)</strong> — key establishment, the principal protection against harvest-now-decrypt-later.</li><li><strong>FIPS 204 (ML-DSA)</strong> and <strong>FIPS 205 (SLH-DSA)</strong> — signature schemes that confirm identity and the integrity of software.</li><li>In 2025 NIST added <strong>HQC</strong> as a backup key-establishment algorithm.</li></ul>
+<p>National authorities — the US security agencies among them — have fixed timetables for adopting quantum-resistant methods over the late 2020s and early 2030s, while suppliers are building post-quantum features into browsers, operating systems, cloud platforms and security tools.</p>
+<p><strong>Encryption promises secrecy into the future; quantum machines cut short how long that promise can be kept.</strong></p>
+<h3>In a nutshell</h3>
+<p><strong>Essence:</strong> data stolen now can be decrypted later and migration takes years, so post-quantum planning has to start now, not when quantum computers arrive.</p>
+<h2>The uncomfortable reality</h2>
+<p>Most businesses don't know <strong>where</strong> encryption is used, <strong>which algorithms</strong> protect which data or <strong>which vendors</strong> control those choices.</p>
+<p>They assume IT providers will deal with it. Some will. But without an inventory and a plan, organisations discover too late that critical systems, devices or partner links can't be upgraded easily.</p>
+<p><strong>Nothing can be replaced until it has been found.</strong></p>
+<h2>The Secrecy Clock</h2>
+<p>The cryptographer <strong>Michele Mosca</strong> offered a simple way to judge urgency, expressed here in business terms:</p>
+<ul><li><strong>S — secrecy life:</strong> how many years must the data stay confidential?</li><li><strong>M — migration time:</strong> how many years to move to quantum-safe encryption?</li><li><strong>Q — quantum arrival:</strong> how many years until a quantum computer could break today's encryption? (Unknown, with wide expert disagreement.)</li></ul>
+<p><strong>If S + M exceeds Q, the data is already exposed.</strong></p>
+<p>If medical records must remain confidential for 15 years and migration takes 5, protection must last 20 years — and few experts would guarantee today's public-key encryption for that long.</p>
+<h2>Four steps to readiness</h2>
+<h3>1. Inventory</h3>
+<p>Find where cryptography sits — applications, databases, networks, devices, certificates, third-party services and code — and record algorithms and key sizes.</p>
+<h3>2. Prioritise</h3>
+<p>Rank systems by the secrecy life of their data and by exposure — external connections, long-lived data, critical operations.</p>
+<h3>3. Build crypto-agility</h3>
+<p>Design systems so algorithms can be swapped without rebuilding, and ask vendors for post-quantum roadmaps written into contracts.</p>
+<h3>4. Migrate and test</h3>
+<p>Begin with high-priority systems, using recommended <strong>hybrid</strong> approaches that combine classical and post-quantum algorithms during transition, and test performance and compatibility.</p>
+<h2>For practitioners: where audit and advisory fit</h2>
+<ul><li><strong>Add cryptography to IT risk assessments.</strong> Ask management for an inventory of algorithms protecting sensitive data and external connections.</li><li><strong>Link data retention to secrecy life.</strong> Statutory retention periods for books, tax records and client files tell you how long confidentiality must last.</li><li><strong>Review vendor contracts</strong> for post-quantum roadmaps and the right to require algorithm upgrades.</li><li><strong>Report progress to the audit committee</strong> using simple metrics — share of systems inventoried and share of high-priority flows protected.</li><li><strong>Protect the practice's own data.</strong> CA firms hold years of confidential client information; choose cloud, email and document providers with clear post-quantum plans.</li></ul>
+<h2>Illustration</h2>
+<p>Take an illustrative health insurer holding medical and financial data on 10 million customers.</p>
+<p><strong>The clock:</strong></p>
+<ul><li><strong>S</strong> — medical data must stay confidential for at least 20 years.</li><li><strong>M</strong> — an initial assessment estimates 6 years to migrate core systems and partner links.</li><li><strong>S + M = 26 years</strong>, and no credible expert can promise current public-key encryption will last that long.</li></ul>
+<p><strong>Actions:</strong></p>
+<ul><li>Nine months spent cataloguing cryptography uncover more than 400 systems and interfaces, old hospital links among them.</li><li>High-priority data transfers move to hybrid post-quantum key exchange as vendor support arrives.</li><li>Procurement contracts now require a post-quantum roadmap.</li><li>The board receives an annual progress report.</li></ul>
+<p><strong>The insurer can't control when quantum computers arrive. It can control how much of its data is still exposed when they do.</strong></p>
+<h2>Measures of progress</h2>
+<ul><li>Share of systems inventoried for cryptography.</li><li>Share of high-priority data flows using quantum-resistant key exchange.</li><li>Number of critical vendors with a documented post-quantum roadmap.</li><li>Systems able to change algorithms without major redesign.</li></ul>
+<h2>Outlook: the coming decade</h2>
+<p>Post-quantum options are likely to become defaults in browsers, cloud services and operating systems during the late 2020s, and regulators in finance, health and government contracting will probably set migration expectations. <strong>Organisations starting now can migrate calmly within normal refresh cycles; those waiting will migrate in a rush, under deadlines, at higher cost.</strong></p>
+<h2>Immediate actions by role</h2>
+<ul><li><strong>Board:</strong> find out if a post-quantum plan is in place and when it will come to the board.</li><li><strong>CISO:</strong> begin listing the cryptography used by internet-facing systems.</li><li><strong>Procurement:</strong> build post-quantum roadmap questions into IT contracts.</li><li><strong>Data owners:</strong> grade data according to how long it must stay secret.</li></ul>
+<h2>Illustration from a smaller enterprise</h2>
+<p>Take an illustrative 50-person legal-services firm holding client contracts that must stay secret for decades, with no in-house security team.</p>
+<p>It asks its cloud, email and document-management providers about their post-quantum plans, picks those with clear roadmaps and keeps software updated. <strong>It can't build quantum-safe encryption itself, but it can choose partners who will.</strong></p>
+<h2>The objection we hear most — and our response</h2>
+<p><strong>The objection:</strong> &quot;Quantum computers that break encryption may be decades away, or may never work at scale. This distracts from today's real cyber threats.&quot;</p>
+<p><strong>The answer:</strong> The timing is uncertain, but the deadline isn't set by the quantum computer alone — it's set by how long data must stay secret and how long migration takes. NIST has published standards and proposed deprecation dates, and vendors and regulators are moving. Much of the work — inventory, crypto-agility, vendor management — improves today's security too. <strong>Preparing isn't a bet that quantum arrives soon; it's insurance against the cost of being late.</strong></p>
+<h2>Practitioners' FAQ</h2>
+<p><strong>&quot;Should small businesses worry?&quot;</strong></p>
+<p>Mostly through vendors: choose providers with clear post-quantum roadmaps and keep software current.</p>
+<p><strong>&quot;Isn't the cloud provider handling it?&quot;</strong></p>
+<p>Major providers are adding post-quantum options, but responsibility for applications, data and configuration stays with the customer.</p>
+<p><strong>&quot;Does quantum threaten all encryption?&quot;</strong></p>
+<p>The main exposure is public-key cryptography for key exchange and signatures; symmetric ciphers such as AES, using longer keys, are regarded as more robust.</p>
+<p><strong>&quot;What is crypto-agility?&quot;</strong></p>
+<p>Being able to swap encryption algorithms rapidly without rebuilding the systems that use them.</p>
+<p><strong>Position as at October 2026:</strong> NIST's post-quantum standards FIPS 203, 204 and 205 (August 2024) are being implemented by major technology vendors, with HQC selected as a backup algorithm in 2025. NIST has proposed deprecating RSA and elliptic-curve algorithms by 2030 and disallowing them by 2035. Check sector regulators' guidance for migration expectations.</p>
+<h2>Pitfalls</h2>
+<ul><li>Treating quantum risk as a concern only for governments and banks.</li><li>Waiting for quantum computers before planning.</li><li>Having no inventory of cryptography in use.</li><li>Buying new systems without post-quantum roadmaps.</li><li>Treating migration as one project rather than building crypto-agility.</li></ul>
+<h2>Terms explained</h2>
+<ul><li><strong>Quantum computer</strong> — a device exploiting quantum physics to crack particular problems much faster than conventional machines.</li><li><strong>Public-key cryptography</strong> — encryption built on a matched pair of keys, used for secure links and digital signatures.</li><li><strong>Post-quantum cryptography</strong> — methods designed to resist quantum attacks.</li><li><strong>Harvest now, decrypt later</strong> — stealing encrypted data now to decrypt in future.</li><li><strong>Crypto-agility</strong> — changing encryption methods without redesigning systems.</li><li><strong>Hybrid key exchange</strong> — running classical and post-quantum techniques together while migration is under way.</li><li><strong>Deprecation</strong> — an official notice that a technology is obsolete and will be withdrawn.</li></ul>
+<h2>Action checklist</h2>
+<p>☐  Cryptographic inventory under way</p>
+<p>☐  Data classified by required years of secrecy</p>
+<p>☐  Post-quantum roadmaps requested from vendors</p>
+<p>☐  Crypto-agility specified for new systems</p>
+<p>☐  Annual board update scheduled</p>
+<h2>Discussion points for the team</h2>
+<p>1. Which data must stay secret for more than ten years?</p>
+<p>2. Do we know where encryption is used across our systems?</p>
+<p>3. Which vendor controls our most important encryption?</p>
+<p>4. When did the board last discuss this risk?</p>
+<h2>Key message</h2>
+<p>Encryption guards the future as well as the present. Work out how long secrets must last, and plan from that number.</p>
+<h2>Half-hour action exercise</h2>
+<p>List the three types of data in the business that must stay confidential longest and estimate <strong>how many years</strong> of secrecy each requires.</p>
+<p>Then ask the IT head or main vendor: <strong>&quot;What is our post-quantum plan, and when will it protect this data?&quot;</strong> No answer means it goes on the next board agenda.</p>
+<h2>Summary for busy professionals</h2>
+<ul><li>Shor's 1994 algorithm proved that a capable quantum machine could defeat common public-key encryption.</li><li>Because data can be harvested now and decrypted later, long-lived records are already at risk.</li><li>NIST published post-quantum standards in August 2024 and proposed deprecating RSA and ECC by 2030.</li><li>If secrecy life plus migration time exceeds the time until quantum arrives, the data is already exposed.</li><li>Inventory, prioritise, build crypto-agility and migrate — and put the topic on the audit committee agenda.</li></ul>
+<p><strong>The quantum computer isn't here yet. The deadline for preparing for it already is.</strong></p>
+<p><em>Article 83 of a 100-part practitioner series by Aashok Kumar Sharma, Founder, Aashok F&amp;C Advisory.</em></p>
+<h2>References</h2>
+<ul><li>Peter W. Shor, &quot;Algorithms for Quantum Computation: Discrete Logarithms and Factoring,&quot; <em>Proceedings of the 35th Annual Symposium on Foundations of Computer Science</em> (1994).</li><li>National Institute of Standards and Technology, FIPS 203, FIPS 204 and FIPS 205 (13 August 2024); NIST IR 8547 (draft), <em>Transition to Post-Quantum Cryptography Standards</em> (November 2024). nist.gov</li><li>Michele Mosca, &quot;Cybersecurity in an Era with Quantum Computers: Will We Be Ready?&quot; <em>IEEE Security &amp; Privacy</em> 16(5) (2018).</li><li>Simon Singh, <em>The Code Book</em> (Fourth Estate, 1999) — on Enigma and Bletchley Park.</li></ul>
+<p><strong>About the author</strong></p>
+<p>Aashok Kumar Sharma founded Aashok F&amp;C Advisory, a Guwahati-based practice offering finance, accounting, compliance and advisory support to SMEs, MSMEs, founders, chartered accountants and overseas clients. Over more than 16 years he has worked across fintech, technology, manufacturing and professional services — including financial reporting, reconciliations, audit readiness and internal controls for a US-based fintech.</p>
+<p>Questions or a different practice experience? Share them in the comments — practitioner discussion is what makes these frameworks better.</p>
+<p><em>Disclaimer: This article is intended for general information and education only. It is not legal, tax, investment or accounting advice for any specific situation. Laws, rates and thresholds change; verify current provisions with official sources or a qualified professional before acting. Cases cited are drawn from public regulatory and court records; scenarios described as examples are illustrative composites.</em></p>
+<p>#ArtificialIntelligence #Technology #Innovation #Finance #Accounting</p>

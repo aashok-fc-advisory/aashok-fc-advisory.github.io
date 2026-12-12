@@ -1,0 +1,47 @@
+---
+layout: default
+body_class: post-page
+---
+{% assign words = content | number_of_words %}{% assign minutes = words | divided_by: 200 | plus: 1 %}{% assign abs = page.url | absolute_url %}{% assign wa = page.title | append: ' ' | append: abs | uri_escape %}
+<article class="article">
+  <header class="article-hero">
+    <div class="wrap narrow">
+      <p class="eyebrow"><a href="{{ '/articles/' | relative_url }}">Practitioner series</a> · Article {{ page.number }} of {{ site.series_total }} · {{ page.category_name }}</p>
+      <h1>{{ page.title }}</h1>
+      <p class="lede">{{ page.description }}</p>
+      <p class="meta">By <strong>{{ site.author.name }}</strong> · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %B %Y' }}</time> · {{ minutes }} min read</p>
+    </div>
+  </header>
+  <div class="wrap narrow">
+    <img class="article-cover" src="{{ page.cover | relative_url }}" alt="Cover image: {{ page.title | escape }}" width="1600" height="900">
+    <div class="prose">
+      {{ content }}
+    </div>
+    <aside class="share">
+      <span>Share this article</span>
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | uri_escape }}" rel="noopener" target="_blank">LinkedIn</a>
+      <a href="https://wa.me/?text={{ wa }}" rel="noopener" target="_blank">WhatsApp</a>
+      <a href="https://twitter.com/intent/tweet?url={{ page.url | absolute_url | uri_escape }}&amp;text={{ page.title | uri_escape }}" rel="noopener" target="_blank">X</a>
+      <a href="mailto:?subject={{ page.title | uri_escape }}&amp;body={{ page.url | absolute_url | uri_escape }}">Email</a>
+    </aside>
+    <section class="author-card">
+      <img src="{{ '/assets/img/logo.png' | relative_url }}" alt="" width="72" height="72">
+      <div>
+        <h3>Aashok Kumar Sharma</h3>
+        <p>Founder, Aashok F&amp;C Advisory, Guwahati. 16+ years in finance and accounting across Indian GAAP, Ind AS, FP&amp;A, Indian tax and US GAAP.</p>
+        <a class="btn btn-navy btn-sm" href="{{ '/contact/' | relative_url }}">Discuss your situation</a>
+      </div>
+    </section>
+    <nav class="post-nav" aria-label="More articles">
+      {% if page.previous %}<a class="prev" href="{{ page.previous.url | relative_url }}"><small>← Previous · Article {{ page.previous.number }}</small><span>{{ page.previous.title }}</span></a>{% else %}<span></span>{% endif %}
+      {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><small>Next · Article {{ page.next.number }} →</small><span>{{ page.next.title }}</span></a>{% endif %}
+    </nav>
+  </div>
+</article>
+<section class="band band-teal">
+  <div class="wrap center narrow">
+    <h2>Get the next article in your inbox</h2>
+    <p>One practitioner article a day — cases, frameworks and checklists you can use with clients.</p>
+    <a class="btn btn-gold" href="{{ site.links.substack }}" rel="noopener">Subscribe free on Substack</a>
+  </div>
+</section>

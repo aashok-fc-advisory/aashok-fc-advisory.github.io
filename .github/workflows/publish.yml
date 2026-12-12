@@ -1,0 +1,59 @@
+name: Build and publish site
+
+# Rebuilds the site on every push and once a day at 16:35 IST (11:05 UTC).
+# Posts dated in the future are skipped by Jekyll (future: false), so each
+# article goes live automatically on the first build after its 4:30 PM IST date.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "5 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - uses: actions/upload-pages-artifact@v3
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  # GitHub pauses scheduled workflows after 60 days without repository activity.
+  # This records each scheduled publish so the daily schedule keeps running
+  # until the 100th article is out.
+  keepalive:
+    if: github.event_name == 'schedule'
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > .github/last-scheduled-publish.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/last-scheduled-publish.txt
+          git commit -m "Scheduled publish $(date -u +%F) [skip ci]" || echo "nothing to commit"
+          git push

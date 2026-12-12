@@ -1,0 +1,36 @@
+---
+layout: page
+title: "Contact"
+eyebrow: "Contact"
+heading: "Let’s talk about what’s pending."
+lede: "Share a few details and we will come back to you with next steps."
+permalink: /contact/
+---
+<section class="section bg-light">
+  <div class="wrap contact-grid">
+    <form class="card form" id="enquiry" onsubmit="return sendEnquiry(event)">
+      <h2>Send an enquiry</h2>
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Phone / WhatsApp<input name="phone" type="tel" autocomplete="tel"></label>
+      <label>Company name<input name="company" autocomplete="organization"></label>
+      <label>What do you need help with?
+        <select name="topic"><option>Accounting and bookkeeping</option><option>GST compliance</option><option>TDS and income tax</option><option>FP&amp;A and monthly MIS</option><option>Audit readiness and controls</option><option>SAP / Tally support</option><option>US GAAP / overseas support</option><option>Something else</option></select>
+      </label>
+      <label>Tell us what is pending<textarea name="message" rows="5" required></textarea></label>
+      <button class="btn btn-navy" type="submit">Send enquiry</button>
+      <p class="muted small">This opens your email app with the details filled in, addressed to {{ site.email }}.</p>
+    </form>
+    <div class="contact-side">
+      <div class="card"><h3>📧 Email</h3><p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p></div>
+      <div class="card"><h3>📍 Based in</h3><p>Guwahati, Assam, India — serving clients across India and overseas, remotely.</p></div>
+      <div class="card"><h3>💼 LinkedIn</h3><p><a href="{{ site.links.linkedin }}" rel="noopener">Aashok F&amp;C Advisory</a></p></div>
+      <div class="card card-navy"><h3>What happens next</h3><ul class="ticks light"><li>We review your note and any pending items</li><li>A 30-minute call to understand the backlog</li><li>A prioritised plan — oldest and largest risks first</li></ul></div>
+    </div>
+  </div>
+</section>
+<script>
+function sendEnquiry(e){e.preventDefault();var f=e.target,g=function(n){return f.elements[n].value||''};
+var body='Name: '+g('name')+'\nEmail: '+g('email')+'\nPhone: '+g('phone')+'\nCompany: '+g('company')+'\nTopic: '+g('topic')+'\n\n'+g('message');
+location.href='mailto:{{ site.email }}?subject='+encodeURIComponent('Enquiry: '+g('topic')+' — '+g('name'))+'&body='+encodeURIComponent(body);return false;}
+</script>

@@ -1,0 +1,8 @@
+<a class="post-card" href="{{ include.post.url | relative_url }}" data-cat="{{ include.post.category_name }}">
+  <img src="{{ include.post.cover | relative_url }}" alt="" loading="lazy" width="1600" height="900">
+  <div class="post-card-body">
+    <p class="post-card-meta"><span class="pill">{{ include.post.category_name }}</span> Article {{ include.post.number }} · {{ include.post.date | date: '%-d %b %Y' }}</p>
+    <h3>{{ include.post.title }}</h3>
+    <p>{{ include.post.description | truncate: 150 }}</p>
+  </div>
+</a>

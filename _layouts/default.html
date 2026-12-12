@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="{{ '/favicon.png' | relative_url }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+{% seo %}
+{% feed_meta %}
+<meta name="theme-color" content="#0E1B2E">
+</head>
+<body class="{{ page.body_class | default: 'page' }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Aashok F&amp;C Advisory home">
+      <span class="brand-mark">A</span>
+      <span class="brand-text"><strong>Aashok F&amp;C Advisory</strong><small>Finance · Accounting · Compliance · Advisory</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" onclick="document.body.classList.toggle('menu-open');this.setAttribute('aria-expanded',document.body.classList.contains('menu-open'))"><span></span><span></span><span></span></button>
+    <nav class="menu" aria-label="Main">
+      <a href="{{ '/services/' | relative_url }}" {% if page.url == '/services/' %}aria-current="page"{% endif %}>Services</a>
+      <a href="{{ '/articles/' | relative_url }}" {% if page.layout == 'post' or page.url == '/articles/' %}aria-current="page"{% endif %}>Articles</a>
+      <a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}aria-current="page"{% endif %}>About</a>
+      <a class="btn btn-gold btn-sm" href="{{ '/contact/' | relative_url }}">Book a consultation</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+{{ content }}
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand brand-light" href="{{ '/' | relative_url }}"><span class="brand-mark">A</span><span class="brand-text"><strong>Aashok F&amp;C Advisory</strong><small>Guwahati, Assam, India · Serving clients worldwide</small></span></a>
+      <p class="footer-tag">Books true. Filings current. Cash visible.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <a href="{{ '/services/' | relative_url }}">Services</a>
+      <a href="{{ '/articles/' | relative_url }}">Articles</a>
+      <a href="{{ '/about/' | relative_url }}">About</a>
+      <a href="{{ '/contact/' | relative_url }}">Contact</a>
+    </div>
+    <div>
+      <h4>Follow the series</h4>
+      <a href="{{ site.links.substack }}" rel="noopener">Substack newsletter</a>
+      <a href="{{ site.links.linkedin }}" rel="noopener">LinkedIn</a>
+      <a href="{{ site.links.website }}" rel="noopener">WordPress site</a>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a>
+    </div>
+    <div>
+      <h4>Get in touch</h4>
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+    </div>
+  </div>
+  <div class="wrap footer-legal">
+    <p>© {{ site.time | date: '%Y' }} Aashok F&amp;C Advisory. Articles are for general information only and are not legal, tax, investment or accounting advice for any specific situation.</p>
+  </div>
+</footer>
+</body>
+</html>
