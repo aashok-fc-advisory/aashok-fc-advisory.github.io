@@ -1,13 +1,14 @@
 name: Build and publish site
 
-# Rebuilds the site on every push and once a day at 16:35 IST (11:05 UTC).
+# Rebuilds the site on every push and every hour from 16:35 to 23:35 IST
+# (11:05-18:05 UTC), so a late or skipped GitHub schedule is caught by the next run.
 # Posts dated in the future are skipped by Jekyll (future: false), so each
 # article goes live automatically on the first build after its 4:30 PM IST date.
 on:
   push:
     branches: [main]
   schedule:
-    - cron: "5 11 * * *"
+    - cron: "5 11-18 * * *"
   workflow_dispatch:
 
 permissions:
@@ -51,7 +52,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          date -u +"%Y-%m-%dT%H:%M:%SZ" > .github/last-scheduled-publish.txt
+          date -u +"%F" > .github/last-scheduled-publish.txt
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .github/last-scheduled-publish.txt
