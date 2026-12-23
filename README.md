@@ -25,6 +25,7 @@ Practical articles on finance, accounting, tax and compliance by Aashok Kumar Sh
 ## Contact
 
 - Website: <https://aashok-fc-advisory.github.io>
+- Newsletter: <https://aashokfcadvisory.substack.com>
 - Book a consultation: <https://calendly.com/aashok_fc_advisory>
 - LinkedIn: <https://www.linkedin.com/company/aashok-fc-advisory>
 - Email: <AashokFCAdvisory@gmail.com>
