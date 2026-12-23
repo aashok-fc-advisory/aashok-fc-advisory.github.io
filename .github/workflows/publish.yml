@@ -83,7 +83,7 @@ jobs:
           git diff --cached --quiet || git commit -qm "Articles released to $(TZ=Asia/Kolkata date +%F)"
           git push origin reader
           if [ -n "$GITEA_TOKEN" ]; then
-            git push --force "https://AashokFCAdvisory:${GITEA_TOKEN}@gitea.com/AashokFCAdvisory/articles.git" reader:main
+            git push --force "https://AashokFCAdvisory:${GITEA_TOKEN}@gitea.com/AashokFCAdvisory/articles.git" reader
           else
             echo "GITEA_TOKEN is not set; skipping the gitea.com copy"
           fi
