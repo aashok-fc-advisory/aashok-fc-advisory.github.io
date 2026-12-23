@@ -250,4 +250,4 @@ Questions or a different practice experience? Share them in the comments — pra
 
 [Read on the website](https://aashok-fc-advisory.github.io/articles/the-1-that-moves-profit-11-pricing-lessons-for-clients-and-for-ca-prac/)
 
-[← Article 10](010-advising-the-family-firm-separating-kinship-ownership-and-money-before.md) · [All articles](../README.md)
+[← Article 10](010-advising-the-family-firm-separating-kinship-ownership-and-money-before.md) · [All articles](../README.md) · [Article 12 →](012-drawings-director-loans-and-the-shared-bank-account-getting-clients-to.md)

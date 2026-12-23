@@ -2,14 +2,15 @@
 
 Practical articles on finance, accounting, tax and compliance by Aashok Kumar Sharma, for business owners, CFOs and practitioners. A new article is added every day at about 4:35 PM IST.
 
-[![The 1% That Moves Profit 11%: Pricing Lessons for Clients — and for CA Practices Themselves](assets/covers/article-011.jpg)](articles/011-the-1-that-moves-profit-11-pricing-lessons-for-clients-and-for-ca-prac.md)
+[![Drawings, Director Loans and the Shared Bank Account: Getting Clients to Stop Mixing Personal and Business Money](assets/covers/article-012.jpg)](articles/012-drawings-director-loans-and-the-shared-bank-account-getting-clients-to.md)
 
-**Latest: [Article 11: The 1% That Moves Profit 11%: Pricing Lessons for Clients — and for CA Practices Themselves](articles/011-the-1-that-moves-profit-11-pricing-lessons-for-clients-and-for-ca-prac.md)**
+**Latest: [Article 12: Drawings, Director Loans and the Shared Bank Account: Getting Clients to Stop Mixing Personal and Business Money](articles/012-drawings-director-loans-and-the-shared-bank-account-getting-clients-to.md)**
 
-## Articles (11 of 100 published)
+## Articles (12 of 100 published)
 
 | No. | Article | Topic | Published |
 |---:|---|---|---|
+| 12 | [Drawings, Director Loans and the Shared Bank Account: Getting Clients to Stop Mixing Personal and Business Money](articles/012-drawings-director-loans-and-the-shared-bank-account-getting-clients-to.md) | Founders & Business | 23 Dec 2026 |
 | 11 | [The 1% That Moves Profit 11%: Pricing Lessons for Clients — and for CA Practices Themselves](articles/011-the-1-that-moves-profit-11-pricing-lessons-for-clients-and-for-ca-prac.md) | Founders & Business | 22 Dec 2026 |
 | 10 | [Advising the Family Firm: Separating Kinship, Ownership and Money Before Succession Forces the Issue](articles/010-advising-the-family-firm-separating-kinship-ownership-and-money-before.md) | Founders & Business | 21 Dec 2026 |
 | 9 | [Reading the Term Sheet Before the Founder Signs: What Advisers Must Model in Every Funding Round](articles/009-reading-the-term-sheet-before-the-founder-signs-what-advisers-must-mod.md) | Founders & Business | 20 Dec 2026 |
