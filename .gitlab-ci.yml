@@ -1,0 +1,22 @@
+# GitLab Pages build for the Aashok F&C Advisory site (https://aashokfcadvisory1.gitlab.io).
+# Posts dated in the future are skipped by Jekyll (future: false in _config.yml),
+# so each article goes live on the first build after its 4:30 PM IST date.
+# A daily pipeline schedule (Build > Pipeline schedules) rebuilds the site at 4:35 PM IST.
+image: ruby:3.3
+
+variables:
+  JEKYLL_ENV: production
+  LC_ALL: C.UTF-8
+  TZ: Asia/Kolkata
+
+pages:
+  stage: deploy
+  script:
+    - gem install --no-document 'jekyll:~>4.3' jekyll-feed jekyll-seo-tag jekyll-sitemap
+    - printf 'url: "%s"\n' "${CI_PAGES_URL:-https://aashokfcadvisory1.gitlab.io}" > _config_gitlab.yml
+    - jekyll build --config _config.yml,_config_gitlab.yml -d public
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
