@@ -17,9 +17,11 @@ pipelines:
               echo "url: \"https://aashokfcadvisory.bitbucket.io\"" > _config_bitbucket.yml
               jekyll build --config _config.yml,_config_bitbucket.yml -d /tmp/site
               echo "Articles published: $(ls /tmp/site/articles | wc -l)"
-              cd /tmp/site
-              git init -q
-              git checkout -q -b main
+              rm -f _config_bitbucket.yml
+              git checkout -q --orphan site-build
+              git rm -rfq .
+              git clean -fdxq
+              cp -a /tmp/site/. .
               git add -A
               git -c user.name="Aashok F&C Advisory" -c user.email="aashokfcadvisory@gmail.com" commit -qm "Publish site $(date +%F)"
-              git push -f "$BITBUCKET_GIT_HTTP_ORIGIN" main
+              git push -f origin HEAD:refs/heads/main
