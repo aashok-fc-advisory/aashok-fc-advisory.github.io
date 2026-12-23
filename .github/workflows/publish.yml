@@ -66,6 +66,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GITEA_TOKEN: ${{ secrets.GITEA_TOKEN }}
+      RENDER_DEPLOY_HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
     steps:
       - uses: actions/checkout@v4
       - run: |
@@ -80,10 +81,22 @@ jobs:
           python3 tools/build_reader.py /tmp/reader
           cd /tmp/reader
           git add -A
-          git diff --cached --quiet || git commit -qm "Articles released to $(TZ=Asia/Kolkata date +%F)"
+          changed=no
+          if ! git diff --cached --quiet; then
+            changed=yes
+            git commit -qm "Articles released to $(TZ=Asia/Kolkata date +%F)"
+          fi
           git push origin reader
           if [ -n "$GITEA_TOKEN" ]; then
             git push --force "https://AashokFCAdvisory:${GITEA_TOKEN}@gitea.com/AashokFCAdvisory/articles.git" reader
           else
             echo "GITEA_TOKEN is not set; skipping the gitea.com copy"
+          fi
+          # Render rebuilds only when an article was released or edited, or on a manual run.
+          if [ -n "$RENDER_DEPLOY_HOOK" ]; then
+            if [ "$changed" = yes ] || [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+              curl -fsS -X POST "$RENDER_DEPLOY_HOOK" > /dev/null && echo "Render rebuild requested"
+            fi
+          else
+            echo "RENDER_DEPLOY_HOOK is not set; skipping Render"
           fi
