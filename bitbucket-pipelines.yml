@@ -1,0 +1,25 @@
+# Bitbucket build for the Aashok F&C Advisory site (https://aashokfcadvisory.bitbucket.io).
+# The "source" branch holds the Jekyll source; this pipeline builds it and publishes
+# the generated site to "main", which Bitbucket serves at aashokfcadvisory.bitbucket.io.
+# Posts dated in the future are skipped (future: false), so a daily schedule on the
+# "source" branch at 4:35 PM IST releases each article on its date.
+image: ruby:3.3
+
+pipelines:
+  custom:
+    publish:
+      - step:
+          name: Build and publish site
+          script:
+            - |
+              export TZ=Asia/Kolkata JEKYLL_ENV=production LC_ALL=C.UTF-8
+              gem install --no-document 'jekyll:~>4.3' jekyll-feed jekyll-seo-tag jekyll-sitemap
+              echo "url: \"https://aashokfcadvisory.bitbucket.io\"" > _config_bitbucket.yml
+              jekyll build --config _config.yml,_config_bitbucket.yml -d /tmp/site
+              echo "Articles published: $(ls /tmp/site/articles | wc -l)"
+              cd /tmp/site
+              git init -q
+              git checkout -q -b main
+              git add -A
+              git -c user.name="Aashok F&C Advisory" -c user.email="aashokfcadvisory@gmail.com" commit -qm "Publish site $(date +%F)"
+              git push -f "$BITBUCKET_GIT_HTTP_ORIGIN" main

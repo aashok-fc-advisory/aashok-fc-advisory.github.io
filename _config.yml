@@ -27,3 +27,5 @@ feed:
 exclude:
   - README.md
   - .github
+  - .gitlab-ci.yml
+  - bitbucket-pipelines.yml
