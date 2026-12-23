@@ -58,3 +58,32 @@ jobs:
           git add .github/last-scheduled-publish.txt
           git commit -m "Scheduled publish $(date -u +%F) [skip ci]" || echo "nothing to commit"
           git push
+
+  # Builds a readable Markdown edition of the released articles on the "reader"
+  # branch, and copies it to gitea.com when the GITEA_TOKEN secret is set.
+  reader:
+    needs: build
+    runs-on: ubuntu-latest
+    env:
+      GITEA_TOKEN: ${{ secrets.GITEA_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install --quiet --break-system-packages markdownify==1.2.3
+          git config --global user.name "Aashok F&C Advisory"
+          git config --global user.email "aashokfcadvisory@gmail.com"
+          if git fetch --depth 1000 origin reader:reader; then
+            git worktree add /tmp/reader reader
+          else
+            git worktree add --orphan -b reader /tmp/reader
+          fi
+          python3 tools/build_reader.py /tmp/reader
+          cd /tmp/reader
+          git add -A
+          git diff --cached --quiet || git commit -qm "Articles released to $(TZ=Asia/Kolkata date +%F)"
+          git push origin reader
+          if [ -n "$GITEA_TOKEN" ]; then
+            git push --force "https://AashokFCAdvisory:${GITEA_TOKEN}@gitea.com/AashokFCAdvisory/articles.git" reader:main
+          else
+            echo "GITEA_TOKEN is not set; skipping the gitea.com copy"
+          fi
