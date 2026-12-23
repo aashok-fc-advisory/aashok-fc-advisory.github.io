@@ -12,9 +12,11 @@ variables:
 pages:
   stage: deploy
   script:
-    - gem install --no-document 'jekyll:~>4.3' jekyll-feed jekyll-seo-tag jekyll-sitemap
-    - printf 'url: "%s"\n' "${CI_PAGES_URL:-https://aashokfcadvisory1.gitlab.io}" > _config_gitlab.yml
-    - jekyll build --config _config.yml,_config_gitlab.yml -d public
+    - |
+      gem install --no-document 'jekyll:~>4.3' jekyll-feed jekyll-seo-tag jekyll-sitemap
+      echo "url: \"${CI_PAGES_URL:-https://aashokfcadvisory1.gitlab.io}\"" > _config_gitlab.yml
+      jekyll build --config _config.yml,_config_gitlab.yml -d public
+      ls public/articles | wc -l
   artifacts:
     paths:
       - public
