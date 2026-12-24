@@ -216,4 +216,4 @@ Questions or a different practice experience? Share them in the comments — pra
 
 [Read on the website](https://aashok-fc-advisory.github.io/articles/drawings-director-loans-and-the-shared-bank-account-getting-clients-to/)
 
-[← Article 11](011-the-1-that-moves-profit-11-pricing-lessons-for-clients-and-for-ca-prac.md) · [All articles](../README.md)
+[← Article 11](011-the-1-that-moves-profit-11-pricing-lessons-for-clients-and-for-ca-prac.md) · [All articles](../README.md) · [Article 13 →](013-hiring-the-first-ten-why-early-recruitment-shapes-a-firm-s-culture-con.md)
