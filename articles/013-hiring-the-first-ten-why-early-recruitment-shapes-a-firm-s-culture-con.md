@@ -246,4 +246,4 @@ Questions or a different practice experience? Share them in the comments — pra
 
 [Read on the website](https://aashok-fc-advisory.github.io/articles/hiring-the-first-ten-why-early-recruitment-shapes-a-firm-s-culture-con/)
 
-[← Article 12](012-drawings-director-loans-and-the-shared-bank-account-getting-clients-to.md) · [All articles](../README.md)
+[← Article 12](012-drawings-director-loans-and-the-shared-bank-account-getting-clients-to.md) · [All articles](../README.md) · [Article 14 →](014-before-the-client-signs-the-sanction-letter-borrowing-mistakes-that-tu.md)

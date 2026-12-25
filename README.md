@@ -2,14 +2,15 @@
 
 Practical articles on finance, accounting, tax and compliance by Aashok Kumar Sharma, for business owners, CFOs and practitioners. A new article is added every day at about 4:35 PM IST.
 
-[![Hiring the First Ten: Why Early Recruitment Shapes a Firm's Culture, Controls and Compliance for Years](assets/covers/article-013.jpg)](articles/013-hiring-the-first-ten-why-early-recruitment-shapes-a-firm-s-culture-con.md)
+[![Before the Client Signs the Sanction Letter: Borrowing Mistakes That Turn Business Loans Into Traps](assets/covers/article-014.jpg)](articles/014-before-the-client-signs-the-sanction-letter-borrowing-mistakes-that-tu.md)
 
-**Latest: [Article 13: Hiring the First Ten: Why Early Recruitment Shapes a Firm's Culture, Controls and Compliance for Years](articles/013-hiring-the-first-ten-why-early-recruitment-shapes-a-firm-s-culture-con.md)**
+**Latest: [Article 14: Before the Client Signs the Sanction Letter: Borrowing Mistakes That Turn Business Loans Into Traps](articles/014-before-the-client-signs-the-sanction-letter-borrowing-mistakes-that-tu.md)**
 
-## Articles (13 of 100 published)
+## Articles (14 of 100 published)
 
 | No. | Article | Topic | Published |
 |---:|---|---|---|
+| 14 | [Before the Client Signs the Sanction Letter: Borrowing Mistakes That Turn Business Loans Into Traps](articles/014-before-the-client-signs-the-sanction-letter-borrowing-mistakes-that-tu.md) | Founders & Business | 25 Dec 2026 |
 | 13 | [Hiring the First Ten: Why Early Recruitment Shapes a Firm's Culture, Controls and Compliance for Years](articles/013-hiring-the-first-ten-why-early-recruitment-shapes-a-firm-s-culture-con.md) | Founders & Business | 24 Dec 2026 |
 | 12 | [Drawings, Director Loans and the Shared Bank Account: Getting Clients to Stop Mixing Personal and Business Money](articles/012-drawings-director-loans-and-the-shared-bank-account-getting-clients-to.md) | Founders & Business | 23 Dec 2026 |
 | 11 | [The 1% That Moves Profit 11%: Pricing Lessons for Clients — and for CA Practices Themselves](articles/011-the-1-that-moves-profit-11-pricing-lessons-for-clients-and-for-ca-prac.md) | Founders & Business | 22 Dec 2026 |
