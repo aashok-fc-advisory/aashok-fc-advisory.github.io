@@ -244,4 +244,4 @@ Questions or a different practice experience? Share them in the comments — pra
 
 [Read on the website](https://aashok-fc-advisory.github.io/articles/before-the-client-signs-the-sanction-letter-borrowing-mistakes-that-tu/)
 
-[← Article 13](013-hiring-the-first-ten-why-early-recruitment-shapes-a-firm-s-culture-con.md) · [All articles](../README.md)
+[← Article 13](013-hiring-the-first-ten-why-early-recruitment-shapes-a-firm-s-culture-con.md) · [All articles](../README.md) · [Article 15 →](015-due-diligence-ready-every-year-helping-clients-build-a-business-a-buye.md)

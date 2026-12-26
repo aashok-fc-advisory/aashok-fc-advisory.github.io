@@ -2,14 +2,15 @@
 
 Practical articles on finance, accounting, tax and compliance by Aashok Kumar Sharma, for business owners, CFOs and practitioners. A new article is added every day at about 4:35 PM IST.
 
-[![Before the Client Signs the Sanction Letter: Borrowing Mistakes That Turn Business Loans Into Traps](assets/covers/article-014.jpg)](articles/014-before-the-client-signs-the-sanction-letter-borrowing-mistakes-that-tu.md)
+[![Due-Diligence Ready Every Year: Helping Clients Build a Business a Buyer Would Pay For](assets/covers/article-015.jpg)](articles/015-due-diligence-ready-every-year-helping-clients-build-a-business-a-buye.md)
 
-**Latest: [Article 14: Before the Client Signs the Sanction Letter: Borrowing Mistakes That Turn Business Loans Into Traps](articles/014-before-the-client-signs-the-sanction-letter-borrowing-mistakes-that-tu.md)**
+**Latest: [Article 15: Due-Diligence Ready Every Year: Helping Clients Build a Business a Buyer Would Pay For](articles/015-due-diligence-ready-every-year-helping-clients-build-a-business-a-buye.md)**
 
-## Articles (14 of 100 published)
+## Articles (15 of 100 published)
 
 | No. | Article | Topic | Published |
 |---:|---|---|---|
+| 15 | [Due-Diligence Ready Every Year: Helping Clients Build a Business a Buyer Would Pay For](articles/015-due-diligence-ready-every-year-helping-clients-build-a-business-a-buye.md) | Founders & Business | 26 Dec 2026 |
 | 14 | [Before the Client Signs the Sanction Letter: Borrowing Mistakes That Turn Business Loans Into Traps](articles/014-before-the-client-signs-the-sanction-letter-borrowing-mistakes-that-tu.md) | Founders & Business | 25 Dec 2026 |
 | 13 | [Hiring the First Ten: Why Early Recruitment Shapes a Firm's Culture, Controls and Compliance for Years](articles/013-hiring-the-first-ten-why-early-recruitment-shapes-a-firm-s-culture-con.md) | Founders & Business | 24 Dec 2026 |
 | 12 | [Drawings, Director Loans and the Shared Bank Account: Getting Clients to Stop Mixing Personal and Business Money](articles/012-drawings-director-loans-and-the-shared-bank-account-getting-clients-to.md) | Founders & Business | 23 Dec 2026 |
