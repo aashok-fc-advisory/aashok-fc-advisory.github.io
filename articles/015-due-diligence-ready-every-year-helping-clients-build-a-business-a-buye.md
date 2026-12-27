@@ -229,4 +229,4 @@ Questions or a different practice experience? Share them in the comments — pra
 
 [Read on the website](https://aashok-fc-advisory.github.io/articles/due-diligence-ready-every-year-helping-clients-build-a-business-a-buye/)
 
-[← Article 14](014-before-the-client-signs-the-sanction-letter-borrowing-mistakes-that-tu.md) · [All articles](../README.md)
+[← Article 14](014-before-the-client-signs-the-sanction-letter-borrowing-mistakes-that-tu.md) · [All articles](../README.md) · [Article 16 →](016-winding-up-without-wreckage-a-practitioner-s-guide-to-closing-a-busine.md)
