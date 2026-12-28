@@ -2,14 +2,15 @@
 
 Practical articles on finance, accounting, tax and compliance by Aashok Kumar Sharma, for business owners, CFOs and practitioners. A new article is added every day at about 4:35 PM IST.
 
-[![Winding Up Without Wreckage: A Practitioner's Guide to Closing a Business Properly](assets/covers/article-016.jpg)](articles/016-winding-up-without-wreckage-a-practitioner-s-guide-to-closing-a-busine.md)
+[![Goodwill You Can't Capitalise: Why Reputation Is the Most Valuable Asset Missing From the Accounts](assets/covers/article-017.jpg)](articles/017-goodwill-you-can-t-capitalise-why-reputation-is-the-most-valuable-asse.md)
 
-**Latest: [Article 16: Winding Up Without Wreckage: A Practitioner's Guide to Closing a Business Properly](articles/016-winding-up-without-wreckage-a-practitioner-s-guide-to-closing-a-busine.md)**
+**Latest: [Article 17: Goodwill You Can't Capitalise: Why Reputation Is the Most Valuable Asset Missing From the Accounts](articles/017-goodwill-you-can-t-capitalise-why-reputation-is-the-most-valuable-asse.md)**
 
-## Articles (16 of 100 published)
+## Articles (17 of 100 published)
 
 | No. | Article | Topic | Published |
 |---:|---|---|---|
+| 17 | [Goodwill You Can't Capitalise: Why Reputation Is the Most Valuable Asset Missing From the Accounts](articles/017-goodwill-you-can-t-capitalise-why-reputation-is-the-most-valuable-asse.md) | Founders & Business | 28 Dec 2026 |
 | 16 | [Winding Up Without Wreckage: A Practitioner's Guide to Closing a Business Properly](articles/016-winding-up-without-wreckage-a-practitioner-s-guide-to-closing-a-busine.md) | Founders & Business | 27 Dec 2026 |
 | 15 | [Due-Diligence Ready Every Year: Helping Clients Build a Business a Buyer Would Pay For](articles/015-due-diligence-ready-every-year-helping-clients-build-a-business-a-buye.md) | Founders & Business | 26 Dec 2026 |
 | 14 | [Before the Client Signs the Sanction Letter: Borrowing Mistakes That Turn Business Loans Into Traps](articles/014-before-the-client-signs-the-sanction-letter-borrowing-mistakes-that-tu.md) | Founders & Business | 25 Dec 2026 |

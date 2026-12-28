@@ -215,4 +215,4 @@ Questions or a different practice experience? Share them in the comments — pra
 
 [Read on the website](https://aashok-fc-advisory.github.io/articles/winding-up-without-wreckage-a-practitioner-s-guide-to-closing-a-busine/)
 
-[← Article 15](015-due-diligence-ready-every-year-helping-clients-build-a-business-a-buye.md) · [All articles](../README.md)
+[← Article 15](015-due-diligence-ready-every-year-helping-clients-build-a-business-a-buye.md) · [All articles](../README.md) · [Article 17 →](017-goodwill-you-can-t-capitalise-why-reputation-is-the-most-valuable-asse.md)
