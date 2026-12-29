@@ -255,4 +255,4 @@ Questions or a different practice experience? Share them in the comments — pra
 
 [Read on the website](https://aashok-fc-advisory.github.io/articles/goodwill-you-can-t-capitalise-why-reputation-is-the-most-valuable-asse/)
 
-[← Article 16](016-winding-up-without-wreckage-a-practitioner-s-guide-to-closing-a-busine.md) · [All articles](../README.md)
+[← Article 16](016-winding-up-without-wreckage-a-practitioner-s-guide-to-closing-a-busine.md) · [All articles](../README.md) · [Article 18 →](018-competing-with-corporates-and-platforms-how-smes-and-small-ca-firms-wi.md)

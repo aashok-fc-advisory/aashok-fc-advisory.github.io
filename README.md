@@ -2,14 +2,15 @@
 
 Practical articles on finance, accounting, tax and compliance by Aashok Kumar Sharma, for business owners, CFOs and practitioners. A new article is added every day at about 4:35 PM IST.
 
-[![Goodwill You Can't Capitalise: Why Reputation Is the Most Valuable Asset Missing From the Accounts](assets/covers/article-017.jpg)](articles/017-goodwill-you-can-t-capitalise-why-reputation-is-the-most-valuable-asse.md)
+[![Competing With Corporates and Platforms: How SMEs — and Small CA Firms — Win Without Matching Their Budgets](assets/covers/article-018.jpg)](articles/018-competing-with-corporates-and-platforms-how-smes-and-small-ca-firms-wi.md)
 
-**Latest: [Article 17: Goodwill You Can't Capitalise: Why Reputation Is the Most Valuable Asset Missing From the Accounts](articles/017-goodwill-you-can-t-capitalise-why-reputation-is-the-most-valuable-asse.md)**
+**Latest: [Article 18: Competing With Corporates and Platforms: How SMEs — and Small CA Firms — Win Without Matching Their Budgets](articles/018-competing-with-corporates-and-platforms-how-smes-and-small-ca-firms-wi.md)**
 
-## Articles (17 of 100 published)
+## Articles (18 of 100 published)
 
 | No. | Article | Topic | Published |
 |---:|---|---|---|
+| 18 | [Competing With Corporates and Platforms: How SMEs — and Small CA Firms — Win Without Matching Their Budgets](articles/018-competing-with-corporates-and-platforms-how-smes-and-small-ca-firms-wi.md) | Founders & Business | 29 Dec 2026 |
 | 17 | [Goodwill You Can't Capitalise: Why Reputation Is the Most Valuable Asset Missing From the Accounts](articles/017-goodwill-you-can-t-capitalise-why-reputation-is-the-most-valuable-asse.md) | Founders & Business | 28 Dec 2026 |
 | 16 | [Winding Up Without Wreckage: A Practitioner's Guide to Closing a Business Properly](articles/016-winding-up-without-wreckage-a-practitioner-s-guide-to-closing-a-busine.md) | Founders & Business | 27 Dec 2026 |
 | 15 | [Due-Diligence Ready Every Year: Helping Clients Build a Business a Buyer Would Pay For](articles/015-due-diligence-ready-every-year-helping-clients-build-a-business-a-buye.md) | Founders & Business | 26 Dec 2026 |
