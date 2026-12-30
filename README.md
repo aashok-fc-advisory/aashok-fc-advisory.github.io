@@ -2,14 +2,15 @@
 
 Practical articles on finance, accounting, tax and compliance by Aashok Kumar Sharma, for business owners, CFOs and practitioners. A new article is added every day at about 4:35 PM IST.
 
-[![Competing With Corporates and Platforms: How SMEs — and Small CA Firms — Win Without Matching Their Budgets](assets/covers/article-018.jpg)](articles/018-competing-with-corporates-and-platforms-how-smes-and-small-ca-firms-wi.md)
+[![From Year-End Reconstruction to a Ten-Day Monthly Close: A Practical Blueprint for Accountants](assets/covers/article-019.jpg)](articles/019-from-year-end-reconstruction-to-a-ten-day-monthly-close-a-practical-bl.md)
 
-**Latest: [Article 18: Competing With Corporates and Platforms: How SMEs — and Small CA Firms — Win Without Matching Their Budgets](articles/018-competing-with-corporates-and-platforms-how-smes-and-small-ca-firms-wi.md)**
+**Latest: [Article 19: From Year-End Reconstruction to a Ten-Day Monthly Close: A Practical Blueprint for Accountants](articles/019-from-year-end-reconstruction-to-a-ten-day-monthly-close-a-practical-bl.md)**
 
-## Articles (18 of 100 published)
+## Articles (19 of 100 published)
 
 | No. | Article | Topic | Published |
 |---:|---|---|---|
+| 19 | [From Year-End Reconstruction to a Ten-Day Monthly Close: A Practical Blueprint for Accountants](articles/019-from-year-end-reconstruction-to-a-ten-day-monthly-close-a-practical-bl.md) | Finance & Accounting | 30 Dec 2026 |
 | 18 | [Competing With Corporates and Platforms: How SMEs — and Small CA Firms — Win Without Matching Their Budgets](articles/018-competing-with-corporates-and-platforms-how-smes-and-small-ca-firms-wi.md) | Founders & Business | 29 Dec 2026 |
 | 17 | [Goodwill You Can't Capitalise: Why Reputation Is the Most Valuable Asset Missing From the Accounts](articles/017-goodwill-you-can-t-capitalise-why-reputation-is-the-most-valuable-asse.md) | Founders & Business | 28 Dec 2026 |
 | 16 | [Winding Up Without Wreckage: A Practitioner's Guide to Closing a Business Properly](articles/016-winding-up-without-wreckage-a-practitioner-s-guide-to-closing-a-busine.md) | Founders & Business | 27 Dec 2026 |

@@ -231,4 +231,4 @@ Questions or a different practice experience? Share them in the comments — pra
 
 [Read on the website](https://aashok-fc-advisory.github.io/articles/competing-with-corporates-and-platforms-how-smes-and-small-ca-firms-wi/)
 
-[← Article 17](017-goodwill-you-can-t-capitalise-why-reputation-is-the-most-valuable-asse.md) · [All articles](../README.md)
+[← Article 17](017-goodwill-you-can-t-capitalise-why-reputation-is-the-most-valuable-asse.md) · [All articles](../README.md) · [Article 19 →](019-from-year-end-reconstruction-to-a-ten-day-monthly-close-a-practical-bl.md)
