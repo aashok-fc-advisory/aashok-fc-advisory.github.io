@@ -2,14 +2,15 @@
 
 Practical articles on finance, accounting, tax and compliance by Aashok Kumar Sharma, for business owners, CFOs and practitioners. A new article is added every day at about 4:35 PM IST.
 
-[![From Year-End Reconstruction to a Ten-Day Monthly Close: A Practical Blueprint for Accountants](assets/covers/article-019.jpg)](articles/019-from-year-end-reconstruction-to-a-ten-day-monthly-close-a-practical-bl.md)
+[![Redesigning the Client's Chart of Accounts: Building a Ledger That Answers Management's Questions](assets/covers/article-020.jpg)](articles/020-redesigning-the-client-s-chart-of-accounts-building-a-ledger-that-answ.md)
 
-**Latest: [Article 19: From Year-End Reconstruction to a Ten-Day Monthly Close: A Practical Blueprint for Accountants](articles/019-from-year-end-reconstruction-to-a-ten-day-monthly-close-a-practical-bl.md)**
+**Latest: [Article 20: Redesigning the Client's Chart of Accounts: Building a Ledger That Answers Management's Questions](articles/020-redesigning-the-client-s-chart-of-accounts-building-a-ledger-that-answ.md)**
 
-## Articles (19 of 100 published)
+## Articles (20 of 100 published)
 
 | No. | Article | Topic | Published |
 |---:|---|---|---|
+| 20 | [Redesigning the Client's Chart of Accounts: Building a Ledger That Answers Management's Questions](articles/020-redesigning-the-client-s-chart-of-accounts-building-a-ledger-that-answ.md) | Finance & Accounting | 31 Dec 2026 |
 | 19 | [From Year-End Reconstruction to a Ten-Day Monthly Close: A Practical Blueprint for Accountants](articles/019-from-year-end-reconstruction-to-a-ten-day-monthly-close-a-practical-bl.md) | Finance & Accounting | 30 Dec 2026 |
 | 18 | [Competing With Corporates and Platforms: How SMEs — and Small CA Firms — Win Without Matching Their Budgets](articles/018-competing-with-corporates-and-platforms-how-smes-and-small-ca-firms-wi.md) | Founders & Business | 29 Dec 2026 |
 | 17 | [Goodwill You Can't Capitalise: Why Reputation Is the Most Valuable Asset Missing From the Accounts](articles/017-goodwill-you-can-t-capitalise-why-reputation-is-the-most-valuable-asse.md) | Founders & Business | 28 Dec 2026 |

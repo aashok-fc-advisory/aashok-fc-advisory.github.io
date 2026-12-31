@@ -247,4 +247,4 @@ Questions or a different practice experience? Share them in the comments — pra
 
 [Read on the website](https://aashok-fc-advisory.github.io/articles/from-year-end-reconstruction-to-a-ten-day-monthly-close-a-practical-bl/)
 
-[← Article 18](018-competing-with-corporates-and-platforms-how-smes-and-small-ca-firms-wi.md) · [All articles](../README.md)
+[← Article 18](018-competing-with-corporates-and-platforms-how-smes-and-small-ca-firms-wi.md) · [All articles](../README.md) · [Article 20 →](020-redesigning-the-client-s-chart-of-accounts-building-a-ledger-that-answ.md)
