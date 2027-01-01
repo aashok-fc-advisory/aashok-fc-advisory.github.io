@@ -2,14 +2,15 @@
 
 Practical articles on finance, accounting, tax and compliance by Aashok Kumar Sharma, for business owners, CFOs and practitioners. A new article is added every day at about 4:35 PM IST.
 
-[![Redesigning the Client's Chart of Accounts: Building a Ledger That Answers Management's Questions](assets/covers/article-020.jpg)](articles/020-redesigning-the-client-s-chart-of-accounts-building-a-ledger-that-answ.md)
+[![Beyond the April Budget: Rolling Forecasts and Driver Models Every FP&A Adviser Should Introduce](assets/covers/article-021.jpg)](articles/021-beyond-the-april-budget-rolling-forecasts-and-driver-models-every-fp-a.md)
 
-**Latest: [Article 20: Redesigning the Client's Chart of Accounts: Building a Ledger That Answers Management's Questions](articles/020-redesigning-the-client-s-chart-of-accounts-building-a-ledger-that-answ.md)**
+**Latest: [Article 21: Beyond the April Budget: Rolling Forecasts and Driver Models Every FP&A Adviser Should Introduce](articles/021-beyond-the-april-budget-rolling-forecasts-and-driver-models-every-fp-a.md)**
 
-## Articles (20 of 100 published)
+## Articles (21 of 100 published)
 
 | No. | Article | Topic | Published |
 |---:|---|---|---|
+| 21 | [Beyond the April Budget: Rolling Forecasts and Driver Models Every FP&A Adviser Should Introduce](articles/021-beyond-the-april-budget-rolling-forecasts-and-driver-models-every-fp-a.md) | Finance & Accounting | 1 Jan 2027 |
 | 20 | [Redesigning the Client's Chart of Accounts: Building a Ledger That Answers Management's Questions](articles/020-redesigning-the-client-s-chart-of-accounts-building-a-ledger-that-answ.md) | Finance & Accounting | 31 Dec 2026 |
 | 19 | [From Year-End Reconstruction to a Ten-Day Monthly Close: A Practical Blueprint for Accountants](articles/019-from-year-end-reconstruction-to-a-ten-day-monthly-close-a-practical-bl.md) | Finance & Accounting | 30 Dec 2026 |
 | 18 | [Competing With Corporates and Platforms: How SMEs — and Small CA Firms — Win Without Matching Their Budgets](articles/018-competing-with-corporates-and-platforms-how-smes-and-small-ca-firms-wi.md) | Founders & Business | 29 Dec 2026 |
